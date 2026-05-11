@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 380d4e03661554816a9a3835fd50035a, type: 3}
+  m_Name: Frigate
+  m_EditorClassIdentifier: Assembly-CSharp::FleetCommand.Core.ShipDefinition
+  shipName: Frigate
+  shipType: 0
+  icon: {fileID: 0}
+  baseHP: 100
+  baseShields: 50
+  speed: 4
+  fleetCapacityCost: 1
+  sensorRange: 2
+  maxPerFleet: 0
+  isNonCombat: 0
+  buildTurns: 2
+  metalCost: 50
+  energyCost: 20
+  exoticsCost: 0
+  starterCards:
+  - {fileID: 11400000, guid: a74a1a0e17b084605b203a1f879fb82f, type: 2}
+  - {fileID: 11400000, guid: 2fd259880d84e46b0b19e999efaf62fb, type: 2}
+  - {fileID: 11400000, guid: b3f7e8df468374890a57524506250fee, type: 2}
+  - {fileID: 11400000, guid: 080cee258cc6c4ebdac26d6e1ab28686, type: 2}

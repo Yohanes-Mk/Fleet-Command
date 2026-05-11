@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 380d4e03661554816a9a3835fd50035a, type: 3}
+  m_Name: Carrier
+  m_EditorClassIdentifier: Assembly-CSharp::FleetCommand.Core.ShipDefinition
+  shipName: Carrier
+  shipType: 3
+  icon: {fileID: 0}
+  baseHP: 200
+  baseShields: 60
+  speed: 2
+  fleetCapacityCost: 3
+  sensorRange: 2
+  maxPerFleet: 0
+  isNonCombat: 0
+  buildTurns: 5
+  starterCards:
+  - {fileID: 11400000, guid: 84c22cd78b18744659f2ed2795c3df53, type: 2}
+  - {fileID: 11400000, guid: 028138ec9fb134eb5a0f670cca39d133, type: 2}
+  - {fileID: 11400000, guid: 7eb213258255548c48199b8e9a0013d5, type: 2}
+  - {fileID: 11400000, guid: 080cee258cc6c4ebdac26d6e1ab28686, type: 2}

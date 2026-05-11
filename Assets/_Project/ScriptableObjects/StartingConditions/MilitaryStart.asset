@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be52a823dccdc4130b7f88def5081e6c, type: 3}
+  m_Name: MilitaryStart
+  m_EditorClassIdentifier: Assembly-CSharp::FleetCommand.Core.StartingCondition
+  conditionName: Military Start
+  startingShips:
+  - {fileID: 11400000, guid: 71b86726554da46a5a2965d73c557175, type: 2}
+  - {fileID: 11400000, guid: 618a247e18d874645aec294603c2cf7a, type: 2}
+  - {fileID: 11400000, guid: 618a247e18d874645aec294603c2cf7a, type: 2}
+  - {fileID: 11400000, guid: 4ea5b6ce20dd846a19f39dfefa60e6d6, type: 2}
+  - {fileID: 11400000, guid: 4ea5b6ce20dd846a19f39dfefa60e6d6, type: 2}
+  - {fileID: 11400000, guid: 4ea5b6ce20dd846a19f39dfefa60e6d6, type: 2}
+  - {fileID: 11400000, guid: 4ea5b6ce20dd846a19f39dfefa60e6d6, type: 2}
+  startingMetal: 200
+  startingEnergy: 150
+  startingFood: 100
+  startingExotics: 50
+  startingCommerce: 50
+  homeworldImprovements:
+  - Shipyard_L1
+  bonusTree: 2

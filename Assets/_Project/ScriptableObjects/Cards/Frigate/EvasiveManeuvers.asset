@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54bd426c6944b424094584c72469d5fe, type: 3}
+  m_Name: EvasiveManeuvers
+  m_EditorClassIdentifier: Assembly-CSharp::FleetCommand.Core.CardDefinition
+  cardName: Evasive Maneuvers
+  artwork: {fileID: 0}
+  description: This ship gains +2 evasion. Enemy attacks targeting this ship deal
+    -10 damage.
+  effects:
+  - effectType: 6
+    value: 2
+    target: 0
+    duration: 2
+  oncePerEncounter: 0
+  canUpgrade: 1
